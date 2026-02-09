@@ -1,0 +1,35 @@
+/* GLOBAL LAYOUT FIX */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+#root {
+    height: 100%;
+}
+
+.app-layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-content {
+    flex: 1; /* THIS FIXES FOOTER JUMP */
+}
+
+/* Navbar height consistency */
+.navbar {
+    min-height: 60px;
+}
+
+/* Footer height consistency */
+footer {
+    min-height: 60px;
+}
+
+.navbar {
+    margin-top: 4px;
+}
+
+
